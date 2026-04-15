@@ -1,0 +1,29 @@
+<html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Botão Geek</title>
+</head>
+<body id="corpo" style="text-align:center; padding-top:100px;">
+
+  <h1 id="texto">Modo Normal</h1>
+
+  <button onclick="mudarModo()">Ativar Modo Jedi</button>
+
+  <script>
+    let ativo = false;
+
+    function mudarModo() {
+      if (!ativo) {
+        document.getElementById("corpo").style.backgroundColor = "black";
+        document.getElementById("texto").innerText = "Modo Jedi Ativado";
+      } else {
+        document.getElementById("corpo").style.backgroundColor = "white";
+        document.getElementById("texto").innerText = "Modo Normal";
+      }
+      ativo = !ativo;
+    }
+  </script>
+
+</body>
+</html>
